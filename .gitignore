@@ -1,0 +1,13 @@
+node_modules/
+artifacts/
+source-images/
+research/
+qa/
+.claude/
+.Codex/
+*.log
+README.md
+SOURCES.md
+tools/
+server.mjs
+package*.json
